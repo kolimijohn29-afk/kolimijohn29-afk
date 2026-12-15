@@ -1,16 +1,43 @@
-## Hi there 👋
+Hey,kolimijohn29-afk
 
-<!--
-**kolimijohn29-afk/kolimijohn29-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 CSE (AI & ML) Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student passionate about technology, programming, Artificial Intelligence and building real-world projects.
+
+- 🎓 Studying Computer Science (AI & ML)
+- 🌱 Currently learning Python, Java and Web Development
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 💡 Exploring Backend Development and Problem Solving
+- 🎯 Working towards becoming a skilled Software Engineer
+- ⚡ Believe in learning something new every day!
+
+---
+
+🛠️ Tech Stack
+
+- Languages: Python, Java, C
+- Web: HTML, CSS, JavaScript
+- Interests: AI, ML, Backend Development
+- Tools: Git, GitHub, VS Code
+
+---
+
+📊 My GitHub Journey
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+📫 Connect With Me
+
+- GitHub: "@Kolimijohn29-afk" (https://github.com/Kolimijohn29-afk)
+
+---
+
+⭐ "Dream big. Start small. Stay consistent. Keep coding."
+
+Thanks for visiting my profile! ❤️
